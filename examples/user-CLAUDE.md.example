@@ -1,0 +1,6 @@
+# EXAMPLE of a USER-level file: ~/.claude/CLAUDE.md
+# Applies to YOU only, in every project. NOT shared via git.
+# Exam trap: if team standards are put here, new teammates never receive them.
+
+- Explain changes briefly before making them.
+- I prefer Russian comments in personal scratch projects.

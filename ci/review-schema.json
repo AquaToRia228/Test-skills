@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "file": { "type": "string" },
+          "line": { "type": "integer" },
+          "severity": { "type": "string", "enum": ["high", "medium", "low"] },
+          "category": { "type": "string", "enum": ["bug", "security", "convention", "other"] },
+          "issue": { "type": "string" },
+          "suggested_fix": { "type": "string" },
+          "detected_pattern": { "type": "string" }
+        },
+        "required": ["file", "line", "severity", "category", "issue"]
+      }
+    }
+  },
+  "required": ["findings"]
+}

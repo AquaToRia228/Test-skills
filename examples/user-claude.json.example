@@ -1,0 +1,17 @@
+// EXAMPLE ONLY - do not copy over your real ~/.claude.json.
+// Personal/experimental MCP servers live at USER scope in ~/.claude.json
+// (Windows: C:\Users\<you>\.claude.json). Easiest way to add one:
+//
+//   claude mcp add my-notes --scope user -- npx -y @modelcontextprotocol/server-filesystem C:\notes
+//
+// That writes an entry like this into ~/.claude.json:
+{
+  "mcpServers": {
+    "my-notes": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "C:\\notes"]
+    }
+  }
+}
+// Result: "github" (from project .mcp.json) AND "my-notes" (user scope)
+// are both available at the same time. Check with /mcp.
