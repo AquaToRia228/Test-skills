@@ -1,0 +1,23 @@
+{
+  "name": "cca-domain3-lab",
+  "version": "1.0.0",
+  "description": "**Step 0:** in PowerShell run `.\\setup.ps1` once. It renames `dot-claude` → `.claude` and `dot-mcp.json` → `.mcp.json` (they were delivered under temporary names because those locations are write-protected for remote tools). If scripts are blocked: `powershell -ExecutionPolicy Bypass -File .\\setup.ps1`, or rename the two items manually.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "example": "examples"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.15",
+    "typescript": "^6.0.3"
+  }
+}
